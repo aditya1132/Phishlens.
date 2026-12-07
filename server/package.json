@@ -1,0 +1,17 @@
+{
+  "name": "phishlens-cloud-run-proxy",
+  "version": "1.0.0",
+  "description": "Production Cloud Run proxy for PhishLens - Play Store policy-compliant, zero-logging Gemini & Safe Browsing broker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "axios": "^1.7.2",
+    "@google/genai": "^0.1.1"
+  }
+}

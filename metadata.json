@@ -1,0 +1,6 @@
+{
+  "name": "PhishLens",
+  "description": "Native security utility for detecting phishing, scam messages, and suspicious QR codes powered by Gemini AI and Safe Browsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

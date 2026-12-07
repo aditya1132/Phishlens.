@@ -1,0 +1,15 @@
+{
+  "name": "phishlens-backend-proxy",
+  "version": "1.0.0",
+  "description": "Production-ready Cloud Run server proxy for PhishLens Android app. Enforces zero raw content logging, handles Google Safe Browsing v4 reputation checks, executes Gemini 3.5 Flash security reasoning pipeline, and implements per-device rate limiting.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^0.1.1",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.0",
+    "cors": "^2.8.5"
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Teal Shield -->
+    <path
+        android:fillColor="#20D0A0"
+        android:pathData="M36,26 L66,26 L66,50 C66,63 58,70 51,74 C44,70 36,63 36,50 Z" />
+
+    <!-- Magnifying Glass Lens Outer Background (Masks Shield Behind It) -->
+    <path
+        android:fillColor="#0E1B38"
+        android:pathData="M60,47 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" />
+
+    <!-- Magnifying Glass Lens White Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M60,47 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" />
+
+    <!-- Magnifying Glass Handle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M68.5,55.5 L77.5,64.5" />
+
+    <!-- Teal Checkmark Inside Magnifying Glass -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#20D0A0"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,47 L58.5,51.5 L66,43" />
+
+</vector>
